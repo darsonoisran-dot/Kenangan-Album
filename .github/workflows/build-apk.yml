@@ -38,7 +38,7 @@ jobs:
 
       - name: Install dependencies
         working-directory: ${{ env.PROJECT_DIR }}
-        run: npm install -D typescript
+        run: npm install -D typescript@5.9.3
         
       - name: Buat Android
         working-directory: ${{ env.PROJECT_DIR }}
