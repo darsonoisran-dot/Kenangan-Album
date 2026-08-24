@@ -38,8 +38,8 @@ jobs:
 
       - name: Install dependencies
         working-directory: ${{ env.PROJECT_DIR }}
-        run: npm install
-
+        run: npm install -D typescript
+        
       - name: Buat Android
         working-directory: ${{ env.PROJECT_DIR }}
         run: npx cap add android
